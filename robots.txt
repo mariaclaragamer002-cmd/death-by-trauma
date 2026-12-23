@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://mariaclaragamer002-cmd.github.io/death-by-trauma/sitemap.xml
